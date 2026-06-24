@@ -1,0 +1,5 @@
+code,title,credits,seats,prereq
+PF101,Programming Fundamentals,4,45,NONE
+MTH101,Calculus,3,40,NONE
+ENG101,English Composition,2,35,NONE
+OOP201,Object Oriented Programming,4,40,PF101

@@ -1,0 +1,6 @@
+roll,course_code,semester,status
+BSAI-24-001,PF101,Fall-2026,enrolled
+BSAI-24-002,PF101,Fall-2026,enrolled
+BSAI-24-003,PF101,Fall-2026,enrolled
+BSAI-24-001,MTH101,Fall-2026,enrolled
+BSAI-24-002,ENG101,Fall-2026,enrolled

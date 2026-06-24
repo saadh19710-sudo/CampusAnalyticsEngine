@@ -1,0 +1,4 @@
+roll,semester,amount_due,amount_paid,due_date,paid_date
+BSAI-24-001,Fall-2026,85000,85000,15-09-2026,14-09-2026
+BSAI-24-002,Fall-2026,85000,50000,15-09-2026,20-09-2026
+BSAI-24-003,Fall-2026,85000,0,15-09-2026,15-09-2026

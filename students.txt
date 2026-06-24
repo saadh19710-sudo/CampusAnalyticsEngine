@@ -1,0 +1,5 @@
+roll,name,dept,cgpa,status
+BSAI-24-001,Ali Khan,AI,3.72,active
+BSAI-24-002,Sara Ahmed,AI,3.91,active
+BSAI-24-003,Hamza Iqbal,CS,2.84,active
+BSAI-24-004,Ayesha Noor,DS,3.30,inactive
